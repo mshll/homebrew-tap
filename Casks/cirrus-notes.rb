@@ -1,6 +1,6 @@
 cask "cirrus-notes" do
-  version "0.10.0"
-  sha256 "fea01c6872ccfcda68400cea302ac13e4c1c8fd634c97295c87fda76c484313d"
+  version "0.11.0"
+  sha256 "e0d8156fdae44411c7f4afa7cc34ef794456aed32f9b2c8df1d3fea943a0ad3b"
 
   url "https://github.com/mshll/cirrus/releases/download/v#{version}/Cirrus.dmg"
   name "Cirrus"
