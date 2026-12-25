@@ -1,6 +1,6 @@
 cask "ghostwriter" do
-  version "1.6.0"
-  sha256 "f0ac04fd8020c1f3ed12d2a8d6ebe86186f017da31f6e2367c1cbc9a5036224d"
+  version "1.6.1"
+  sha256 "a365539cc47d02f71bc78081cd0947ffc4dead5b0ce9ff5770b888fd9023daed"
 
   url "https://github.com/mshll/ghostwriter/releases/download/v#{version}/Ghostwriter.dmg"
   name "Ghostwriter"
